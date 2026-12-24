@@ -35,12 +35,11 @@ See below for what matplotx can do.
 
 ### Clean line plots (dufte)
 
-<a href="tests/dufte_comparison.py">
 <table width="100%">
   <tr>
-  <td width="33%"><img src="https://nschloe.github.io/matplotx/ex1-mpl.svg"/></td>
-  <td width="33%"><img src="https://nschloe.github.io/matplotx/ex1-dufte.svg"/></td>
-  <td width="33%"><img src="https://nschloe.github.io/matplotx/ex1-dufte-dracula.svg"/></td>
+  <td width="33%"><a href="https://nschloe.github.io/matplotx/ex1-mpl.svg"><img src="https://nschloe.github.io/matplotx/ex1-mpl.svg" alt="Default Matplotlib style"/></a></td>
+  <td width="33%"><a href="https://nschloe.github.io/matplotx/ex1-dufte.svg"><img src="https://nschloe.github.io/matplotx/ex1-dufte.svg" alt="Dufte style"/></a></td>
+  <td width="33%"><a href="https://nschloe.github.io/matplotx/ex1-dufte-dracula.svg"><img src="https://nschloe.github.io/matplotx/ex1-dufte-dracula.svg" alt="Dufte with Dracula style"/></a></td>
   </tr>
   <tr>
     <td>matplotlib</td>
@@ -54,7 +53,8 @@ See below for what matplotx can do.
     </td>
   </tr>
 </table>
-</a>
+
+The [comparison script](tests/dufte_comparison.py) generates all three plots.
 
 The middle plot is created with
 
